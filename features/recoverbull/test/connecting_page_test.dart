@@ -493,7 +493,10 @@ void main() {
 
     await tester.ensureVisible(find.text('Enter a vault key instead'));
     await tester.tap(find.text('Enter a vault key instead'));
-    await tester.pumpAndSettle();
+    // The connecting loader animates until the probe ends, so the page never
+    // settles: pump through the route transition instead.
+    await tester.pump();
+    await tester.pump(const Duration(seconds: 1));
     expect(find.text('Select Vault Provider'), findsOneWidget);
     await leave(tester);
   });
