@@ -1,8 +1,8 @@
 {
   "onboardingSplashDescription": "Souveräne, selbstverwahrte reine Bitcoin-Wallet und Bitcoin-Börse.",
   "settingsLanguageTitle": "Sprache",
-  "onboardingBullBitcoin": "Bull Bitcoin",
-  "onboardingOwnYourMoney": "Übernehmen Sie die Kontrolle über Ihr Geld",
+  "onboardingBullBitcoin": "Bitcoin Jungle",
+  "onboardingOwnYourMoney": "Pura Vida",
   "getStartedButton": "Loslegen",
   "@getStartedButton": {
     "description": "Final call-to-action button that finishes the install/upgrade wizard"

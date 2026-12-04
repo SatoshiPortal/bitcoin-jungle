@@ -7,11 +7,11 @@
   "@settingsLanguageTitle": {
     "description": "Title for the language selection in app settings"
   },
-  "onboardingBullBitcoin": "비트코인",
+  "onboardingBullBitcoin": "Bitcoin Jungle",
   "@onboardingBullBitcoin": {
     "description": "Brand name displayed in onboarding"
   },
-  "onboardingOwnYourMoney": "당신의 돈을 소유",
+  "onboardingOwnYourMoney": "Pura Vida",
   "@onboardingOwnYourMoney": {
     "description": "Tagline displayed in onboarding splash screen"
   },

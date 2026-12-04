@@ -7,11 +7,11 @@
   "@settingsLanguageTitle": {
     "description": "Title for the language selection in app settings"
   },
-  "onboardingOwnYourMoney": "Possuir seu dinheiro",
+  "onboardingOwnYourMoney": "Pura Vida",
   "@onboardingOwnYourMoney": {
     "description": "Tagline displayed in onboarding splash screen"
   },
-  "onboardingBullBitcoin": "Bull Bitcoin",
+  "onboardingBullBitcoin": "Bitcoin Jungle",
   "@onboardingBullBitcoin": {
     "description": "Brand name displayed in onboarding"
   },

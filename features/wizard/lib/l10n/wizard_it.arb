@@ -1,8 +1,8 @@
 {
   "onboardingSplashDescription": "Portafoglio Bitcoin in autocustodia ed Exchange Bitcoin-only.",
   "settingsLanguageTitle": "Lingua",
-  "onboardingBullBitcoin": "Bull Bitcoin",
-  "onboardingOwnYourMoney": "I tuoi soldi",
+  "onboardingBullBitcoin": "Bitcoin Jungle",
+  "onboardingOwnYourMoney": "Pura Vida",
   "getStartedButton": "Inizia",
   "@getStartedButton": {
     "description": "Final call-to-action button that finishes the install/upgrade wizard"

@@ -1,8 +1,8 @@
 {
   "onboardingSplashDescription": "Soberana auto custódia Bitcoin carteira e serviço de troca apenas Bitcoin.",
   "settingsLanguageTitle": "Língua",
-  "onboardingBullBitcoin": "Bull Bitcoin",
-  "onboardingOwnYourMoney": "Possuir seu dinheiro",
+  "onboardingBullBitcoin": "Bitcoin Jungle",
+  "onboardingOwnYourMoney": "Pura Vida",
   "getStartedButton": "Começar",
   "@getStartedButton": {
     "description": "Final call-to-action button that finishes the install/upgrade wizard"

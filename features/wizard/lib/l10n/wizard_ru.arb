@@ -1,8 +1,8 @@
 {
   "onboardingSplashDescription": "Суверенная самоопека Bitcoin кошелёк и сервис обмена только Bitcoin.",
   "settingsLanguageTitle": "Язык",
-  "onboardingBullBitcoin": "Bitcoin",
-  "onboardingOwnYourMoney": "Иметь свои деньги",
+  "onboardingBullBitcoin": "Bitcoin Jungle",
+  "onboardingOwnYourMoney": "Pura Vida",
   "getStartedButton": "Начать",
   "@getStartedButton": {
     "description": "Final call-to-action button that finishes the install/upgrade wizard"
