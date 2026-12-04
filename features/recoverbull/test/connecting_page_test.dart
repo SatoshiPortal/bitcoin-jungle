@@ -336,7 +336,7 @@ void main() {
 
     expect(
       find.text(
-        'Tor could not start on this device, which is not a network problem. Restart Bull and try again.',
+        'Tor could not start on this device, which is not a network problem. Restart Bitcoin Jungle and try again.',
       ),
       findsOneWidget,
     );
@@ -438,7 +438,9 @@ void main() {
     await tester.pump();
 
     expect(
-      find.text('Bull could not connect to the configured SOCKS5 proxy.'),
+      find.text(
+        'Bitcoin Jungle could not connect to the configured SOCKS5 proxy.',
+      ),
       findsOneWidget,
     );
     expect(find.widgetWithText(BullButton, 'New route'), findsOneWidget);
