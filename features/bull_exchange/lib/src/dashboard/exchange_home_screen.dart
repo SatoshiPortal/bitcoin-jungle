@@ -298,7 +298,7 @@ class ExchangeHomeScreen extends StatelessWidget {
                           onPressed: onHistory,
                           color: context.appColors.onPrimary,
                           iconSize: 32,
-                          icon: const Icon(Icons.history),
+                          icon: const Icon(Icons.list),
                         ),
                         const Gap(8),
                         IconButton(
